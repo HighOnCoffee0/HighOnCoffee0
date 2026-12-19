@@ -1,8 +1,8 @@
 <div>
-<img src="assets/a_header.svg" alt="HighOnCoffee: Python, PyTorch, computer vision" width="830"><br>
+<img src="assets/a_header.svg" alt="HighOnCoffee: Python, Computer Vision, Robotics" width="830"><br>
 <img src="assets/a_about.svg" alt="about.py: class HighOnCoffee, an undergrad student and builder of projects working on deep learning, computer vision, signal and fault analysis; loves Python, Linux, clean code and strong coffee" width="830"><br>
 <img src="assets/sec_a_skills.svg" alt="ls skills/" width="830"><br>
-<img src="assets/skills_a.svg" alt="Python, PyTorch, NumPy, scikit-learn, OpenCV, Linux, VS Code, Arduino IDE" width="560"><br>
+<img src="assets/skills_a.svg" alt="Python, PyTorch, NumPy, scikit-learn, OpenCV, Linux, VS Code, Arduino IDE, Robotics" width="560"><br>
 <img src="assets/sec_a_projects.svg" alt="ls projects/" width="830"><br>
 <a href="https://github.com/HighOnCoffee0/PCNN-Bridge-SHM"><img src="assets/card_pcnn.svg" alt="PCNN-Bridge-SHM: physics-constrained neural network for bridge structural health monitoring" width="404"></a><a href="https://github.com/HighOnCoffee0/Driver-Fatigue-Distraction-Detect"><img src="assets/card_driver.svg" alt="Driver-Fatigue-Distraction-Detect: real-time driver fatigue and distraction monitor" width="404"></a><br>
 <a href="https://github.com/HighOnCoffee0/Fault-Detection-PL_RandForest"><img src="assets/card_fault.svg" alt="Fault-Detection-PL_RandForest: MATLAB GUI for transmission line fault detection" width="404"></a><img src="assets/card_next.svg" alt="next_project: loading" width="404"><br>
