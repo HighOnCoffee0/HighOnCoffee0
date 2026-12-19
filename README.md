@@ -4,7 +4,9 @@
   The coffee-cup image remains your GitHub account avatar.
 -->
 
-<h1 align="center">HighOnCoffee0</h1>
+<p align="center">
+  <img src="./assets/profile-wave.svg" width="100%" alt="HighOnCoffee0 blue and teal gradient wave banner" />
+</p>
 
 <p align="center">
   <picture>
