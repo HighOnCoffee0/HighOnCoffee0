@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="84" viewBox="0 0 830 84" role="img" aria-label="exit 0"><title>exit 0</title><style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;font-size:13px;fill:#F3E3C8}
+.k{fill:#F0A04B}.n{fill:#FFC37A}.s{fill:#4FA89B}.c{fill:#8b949e;font-style:italic}
+.p{fill:#8b949e}.d{fill:#4d5866}.b{font-weight:700}.sm{font-size:11px}.md{font-size:12px}
+.caret{opacity:0}
+@keyframes q{from{opacity:1}to{opacity:1}}
+@keyframes hide{from{opacity:0}to{opacity:0}}
+@keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#F0A04B"/><stop offset=".5" stop-color="#4FA89B"/><stop offset="1" stop-color="#4FA89B" stop-opacity="0"/></linearGradient></defs><rect width="830" height="84" fill="#0d1117"/><rect x="355" y="26" width="120" height="2" rx="1" fill="url(#f)"/><text x="415" y="56" class="c" text-anchor="middle">// exit 0</text></svg>

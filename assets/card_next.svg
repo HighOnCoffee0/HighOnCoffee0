@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="404" height="184" viewBox="0 0 404 184" role="img" aria-label="next_project: loading"><title>next_project: loading</title><style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;font-size:13px;fill:#F3E3C8}
+.k{fill:#F0A04B}.n{fill:#FFC37A}.s{fill:#4FA89B}.c{fill:#8b949e;font-style:italic}
+.p{fill:#8b949e}.d{fill:#4d5866}.b{font-weight:700}.sm{font-size:11px}.md{font-size:12px}
+.caret{opacity:0}
+@keyframes q{from{opacity:1}to{opacity:1}}
+@keyframes hide{from{opacity:0}to{opacity:0}}
+@keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.pb{transform-box:fill-box;transform-origin:0 50%;transform:scaleX(.55);animation:pb 6s steps(14,end) infinite alternate}@keyframes pb{from{transform:scaleX(.08)}to{transform:scaleX(.92)}}</style><rect x="1" y="1" width="402" height="176" rx="9" fill="none" stroke="#26303c" stroke-dasharray="5 5"/><text x="40" y="31" style="font-size:14px;font-weight:700;fill:#8b949e">next_project</text><rect x="20" y="19" width="11" height="14" rx="2" fill="none" stroke="#4d5866" stroke-width="1.5" stroke-dasharray="3 2"/><text x="20" y="64" class="md"><tspan class="k">while</tspan><tspan class="p"> (</tspan>curious<tspan class="p">) {</tspan></text><text x="20" y="82" class="md" xml:space="preserve">  <tspan class="n">build</tspan><tspan class="p">();</tspan></text><text x="20" y="100" class="md p">}</text><rect x="20" y="132" width="300" height="6" rx="3" fill="#1b232d"/><rect class="pb" x="20" y="132" width="300" height="6" rx="3" fill="#F0A04B"/><text x="332" y="139" class="sm p">loading...</text></svg>
