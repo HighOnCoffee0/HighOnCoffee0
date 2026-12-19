@@ -1,36 +1,40 @@
 
-<!-- ================ HEADER ================ -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&text=HighOnCoffee0&fontSize=65&fontColor=283D3D&fontAlignY=40&color=0:DD9547,100:F4B755" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=HighOnCoffee0&fontSize=65&fontAlignY=35&desc=AI%20%7C%20Computer%20Vision%20%7C%20Robotics&descAlignY=55&color=gradient" width="100%" />
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=9D6234&center=true&vCenter=true&width=600&lines=Brewing+Ideas+%E2%98%95;Building+Intelligent+Systems;Experimenting+with+Deep+Learning;Turning+Curiosity+Into+Code" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Computer+Vision+Systems;Experimenting+with+Deep+Learning;Learning+Robotics+and+Intelligent+Systems" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=24292F&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Computer+Vision+Systems;Experimenting+with+Deep+Learning;Learning+Robotics+and+Intelligent+Systems" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=24292F&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Computer+Vision+Systems;Experimenting+with+Deep+Learning;Learning+Robotics+and+Intelligent+Systems" />
+  </picture>
 </h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILD-EXPERIMENT-9D6234?style=for-the-badge&labelColor=283D3D" />
-  <img src="https://img.shields.io/badge/LEARN-REPEAT-DD9547?style=for-the-badge&labelColor=283D3D" />
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Research-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Interests-Robotics%20%26%20CV-orange?style=for-the-badge" />
 </p>
 
 ---
 
-## ☕ A Little About Me
+## About Me
 
-An AI & Data Science student who enjoys building things, breaking them, understanding why they fail, and making them better.
+I'm an AI & Data Science student interested in understanding and building intelligent systems.
+
+I enjoy experimenting, prototyping, learning from failed attempts, and understanding what happens behind the models I build.
 
 - Exploring Deep Learning and Artificial Intelligence
 - Interested in Computer Vision and Robotics
-- Experimenting with neural architectures and intelligent systems
-- Interested in research and practical engineering
-- Learning by building from scratch
+- Learning to build practical AI applications
+- Interested in research, experimentation and engineering
+- Curious about how things work under the hood
 
-> Good ideas, strong coffee, and a lot of experimentation.
+> My goal is not just to use AI models, but to understand, build and improve them.
 
 ---
 
-## What I'm Into
+## Areas of Interest
 
 <table>
 <tr>
@@ -55,7 +59,7 @@ Image Classification
 
 Object Detection
 
-Visual Learning
+Visual Representation Learning
 
 Image Processing
 
@@ -78,22 +82,15 @@ Intelligent Automation
 
 ---
 
-## Tools of the Trade
+## Tech Stack & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,numpy,git,github,linux,arduino,vscode&perline=5" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-</p>
-
 ---
 
-## Things I've Been Building
+## Featured Projects
 
 <table>
 <tr>
@@ -101,16 +98,16 @@ Intelligent Automation
 
 ### Computer Vision
 
-[Explore my repositories](https://github.com/HighOnCoffee0?tab=repositories)
+**[Explore Projects](https://github.com/HighOnCoffee0?tab=repositories)**
 
-Experiments in visual recognition, image processing and computer vision.
+Computer vision experiments, image processing and visual recognition.
 
 </td>
 <td width="50%">
 
 ### Deep Learning
 
-[Explore my repositories](https://github.com/HighOnCoffee0?tab=repositories)
+**[Explore Projects](https://github.com/HighOnCoffee0?tab=repositories)**
 
 Neural networks, transformers and representation learning.
 
@@ -121,18 +118,18 @@ Neural networks, transformers and representation learning.
 
 ### Robotics
 
-[Explore my repositories](https://github.com/HighOnCoffee0?tab=repositories)
+**[Explore Projects](https://github.com/HighOnCoffee0?tab=repositories)**
 
-Embedded AI, robotic perception and autonomous systems.
+Robotics, embedded AI and intelligent automation.
 
 </td>
 <td width="50%">
 
 ### Research & Experiments
 
-[Explore my repositories](https://github.com/HighOnCoffee0?tab=repositories)
+**[Explore Projects](https://github.com/HighOnCoffee0?tab=repositories)**
 
-Paper implementations, experiments and technical explorations.
+Research implementations, paper reproductions and experiments.
 
 </td>
 </tr>
@@ -143,12 +140,24 @@ Paper implementations, experiments and technical explorations.
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HighOnCoffee0&show_icons=true&hide_border=true&bg_color=F5DAB8&title_color=9D6234&text_color=283D3D&icon_color=DD9547&include_all_commits=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HighOnCoffee0&layout=compact&hide_border=true&bg_color=F5DAB8&title_color=9D6234&text_color=283D3D" height="180" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=HighOnCoffee0&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=HighOnCoffee0&show_icons=true&hide_border=true&theme=default&include_all_commits=true" />
+    <img src="https://github-readme-stats.vercel.app/api?username=HighOnCoffee0&show_icons=true&hide_border=true&theme=default&include_all_commits=true" height="180" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HighOnCoffee0&layout=compact&hide_border=true&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HighOnCoffee0&layout=compact&hide_border=true&theme=default" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HighOnCoffee0&layout=compact&hide_border=true&theme=default" height="180" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=HighOnCoffee0&hide_border=true&background=F5DAB8&ring=DD9547&fire=9D6234&currStreakLabel=9D6234&sideLabels=283D3D&currStreakNum=283D3D&sideNums=283D3D&dates=9D6234" width="70%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=HighOnCoffee0&theme=github-dark-blue&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=HighOnCoffee0&theme=default&hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=HighOnCoffee0&theme=default&hide_border=true" width="70%" />
+  </picture>
 </p>
 
 ---
@@ -167,17 +176,17 @@ Paper implementations, experiments and technical explorations.
 
 ## Currently Exploring
 
-- Understanding deep learning architectures
-- Visual representation learning
-- AI applications in robotics
+- Deep learning architectures
+- Computer vision and visual representation learning
+- Practical applications of AI in robotics
 - Efficient and reliable intelligent systems
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:DD9547,100:F4B755" width="100%" />
+  <i>Build. Experiment. Understand. Improve.</i>
 </p>
 
 <p align="center">
-  <i>Stay curious. Keep brewing ideas. ☕</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=gradient" width="100%" />
 </p>
